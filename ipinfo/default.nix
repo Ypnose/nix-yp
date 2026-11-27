@@ -5,13 +5,13 @@
 
 buildGoModule {
   pname = "ipinfo";
-  version = "20260818";
+  version = "20261127";
 
   src = fetchFromGitHub {
     owner = "Ypnose";
     repo = "gools";
-    rev = "9054e15243cfaa080d5ae65a9e6b1e7bd6d09c86";
-    hash = "sha256-mp5WOoSqaRRAbkrqMxUewbDnMEdxdGzodNHC8zyFrVY=";
+    rev = "a41c3ec30b16f89e52e6d5827d845d0f2e030eae";
+    hash = "sha256-XybjnlKijiMjgSov9P4//4fjrCGMW8RqvSKoCB8Hfqk=";
   };
 
   vendorHash = null;
