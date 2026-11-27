@@ -48,6 +48,7 @@
           wakeonlan = build "wakeonlan";
           wg = build-static "wg";
           wifycon = build "wifycon";
+          wswsh = build "wswsh";
           yss = build "yss";
         };
     in {
