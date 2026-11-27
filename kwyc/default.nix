@@ -2,6 +2,7 @@
 , stdenv
 , fetchFromGitLab
 , makeWrapper
+, mksh
 , gawk
 , iproute2
 , nftables
@@ -9,7 +10,7 @@
 
 stdenv.mkDerivation {
   pname = "kwyc";
-  version = "20260530";
+  version = "20261126";
 
   src = fetchFromGitLab {
     domain = "framagit.org";
@@ -23,6 +24,8 @@ stdenv.mkDerivation {
   dontBuild = true;
 
   nativeBuildInputs = [ makeWrapper ];
+
+  buildInputs = [ mksh ];
 
   installPhase = ''
     runHook preInstall

@@ -11,7 +11,7 @@
 
 stdenv.mkDerivation {
   pname = "wifycon";
-  version = "20250706";
+  version = "20261126";
 
   src = fetchFromGitHub {
     owner = "Ypnose";
@@ -25,13 +25,12 @@ stdenv.mkDerivation {
 
   nativeBuildInputs = [ makeWrapper ];
 
+  buildInputs = [ mksh ];
+
   installPhase = ''
     runHook preInstall
 
     install -Dm 0755 ./bin/wifycon "$out/bin/wifycon"
-    # Make sure shebang is modified
-    sed -i "1 s|/usr/bin/mksh|${lib.getBin mksh}/bin/mksh|" \
-      $out/bin/wifycon
     wrapProgram "$out/bin/wifycon" \
       --prefix PATH : "${lib.makeBinPath [ iproute2 procps wpa_supplicant dhcpcd ]}"
 
