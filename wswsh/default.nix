@@ -1,10 +1,11 @@
-{ lib
-, stdenv
-, fetchFromGitHub
-, makeWrapper
-, mksh
-, coreutils-full
-, findutils
+{
+  lib,
+  stdenv,
+  fetchFromGitHub,
+  makeWrapper,
+  mksh,
+  coreutils-full,
+  findutils
 }:
 
 stdenv.mkDerivation (finalAttrs: {

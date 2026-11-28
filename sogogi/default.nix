@@ -1,6 +1,7 @@
-{ lib
-, fetchFromCodeberg
-, buildGoModule
+{
+  lib,
+  fetchFromCodeberg,
+  buildGoModule
 }:
 
 buildGoModule {

@@ -1,10 +1,11 @@
-{ lib
-, stdenv
-, fetchurl
-, perl
-, ncurses
-, openssl
-, libidn2
+{
+  lib,
+  stdenv,
+  fetchurl,
+  perl,
+  ncurses,
+  openssl,
+  libidn2
 }:
 
 stdenv.mkDerivation (finalAttrs: {

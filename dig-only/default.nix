@@ -1,14 +1,15 @@
-{ lib
-, stdenv
-, fetchurl
-, pkg-config
-, perl
-, libidn2
-, libtool
-, openssl
-, libuv
-, liburcu
-, libcap
+{
+  lib,
+  stdenv,
+  fetchurl,
+  pkg-config,
+  perl,
+  libidn2,
+  libtool,
+  openssl,
+  libuv,
+  liburcu,
+  libcap
 }:
 
 stdenv.mkDerivation (finalAttrs: {

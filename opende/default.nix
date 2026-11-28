@@ -1,27 +1,28 @@
-{ lib
-, stdenv
-, fetchFromGitHub
-, cmake
-, pkg-config
-, makeBinaryWrapper
-, alsa-lib
-, libdecor
-, libdrm
-, libffi
-, libglvnd
-, libpulseaudio
-, libx11
-, libxcb
-, libxcursor
-, libxext
-, libxi
-, libxkbcommon
-, libxrandr
-, libxscrnsaver
-, openssl
-, wayland
-, wayland-scanner
-, wayland-protocols
+{
+  lib,
+  stdenv,
+  fetchFromGitHub,
+  cmake,
+  pkg-config,
+  makeBinaryWrapper,
+  alsa-lib,
+  libdecor,
+  libdrm,
+  libffi,
+  libglvnd,
+  libpulseaudio,
+  libx11,
+  libxcb,
+  libxcursor,
+  libxext,
+  libxi,
+  libxkbcommon,
+  libxrandr,
+  libxscrnsaver,
+  openssl,
+  wayland,
+  wayland-scanner,
+  wayland-protocols
 }:
 
 let

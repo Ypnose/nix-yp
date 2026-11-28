@@ -1,12 +1,13 @@
-{ lib
-, stdenv
-, fetchFromGitHub
-, makeWrapper
-, mksh
-, iproute2
-, procps
-, wpa_supplicant
-, dhcpcd
+{
+  lib,
+  stdenv,
+  fetchFromGitHub,
+  makeWrapper,
+  mksh,
+  iproute2,
+  procps,
+  wpa_supplicant,
+  dhcpcd
 }:
 
 stdenv.mkDerivation {

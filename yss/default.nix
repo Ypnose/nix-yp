@@ -1,10 +1,11 @@
-{ lib
-, stdenv
-, fetchFromGitLab
-, makeWrapper
-, hostname
-, coreutils-full
-, gawk
+{
+  lib,
+  stdenv,
+  fetchFromGitLab,
+  makeWrapper,
+  hostname,
+  coreutils-full,
+  gawk
 }:
 
 stdenv.mkDerivation {

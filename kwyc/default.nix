@@ -1,11 +1,12 @@
-{ lib
-, stdenv
-, fetchFromGitLab
-, makeWrapper
-, mksh
-, gawk
-, iproute2
-, nftables
+{
+  lib,
+  stdenv,
+  fetchFromGitLab,
+  makeWrapper,
+  mksh,
+  gawk,
+  iproute2,
+  nftables
 }:
 
 stdenv.mkDerivation {
