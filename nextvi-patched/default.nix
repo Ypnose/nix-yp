@@ -6,13 +6,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "nextvi";
-  version = "7.8";
+  version = "7.10";
 
   src = fetchFromGitHub {
     owner = "kyx0r";
     repo = "nextvi";
     tag = finalAttrs.version;
-    hash = "sha256-heIsBDxCx+DKft6slKDw2YG8AdK887e27WlqrUV87bM=";
+    hash = "sha256-iOx7cgnM9LbVgmDUOiGF9Xr2+5Ig3ZE8iXdaqh8f+yU=";
   };
 
   strictDeps = true;
