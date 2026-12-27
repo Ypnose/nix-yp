@@ -48,13 +48,13 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "opende";
-  version = "1.0.5";
+  version = "1.0.7";
 
   src = fetchFromGitHub {
     owner = "jarmitage99";
     repo = "OpenDE";
     tag = finalAttrs.version;
-    hash = "sha256-VZd6HWcP70kR+L+tO7rd7n7eVG/qXMZo/SttNpYbPdo=";
+    hash = "sha256-qbZ0dpO6XuGB5ErspCaVC67DI6p9poeyoGyoiWgrnS4=";
   };
 
   strictDeps = true;
